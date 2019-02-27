@@ -1,4 +1,4 @@
-## Theory
+### Theory
 * Macroelement formulation
 * Sectional response
 * Shear response
@@ -7,7 +7,7 @@
 * Mass matrix
 * Drift model
 
-## OpenSees modeling commands for the macro-element
+### OpenSees modeling commands for the macro-element
 * Node definition
 * Material/section definition
 * Macroelement definition
@@ -27,4 +27,4 @@
 ## Downloads
 * Installing OpenSees on a new machine
 * Added libraries download
-* Examples library**
+* Examples library
