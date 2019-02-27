@@ -17,3 +17,5 @@ In addition to the macro-element and the corresponding nD-models, the following 
 * Timber floor stiffness: simplified modelling of the in-plane stiffness of deformable floors through an elastic orthotropic membrane.
 
 Next to providing the necessary documentation as well as the input code and an executable of OpenSees that includes the newly developed element, this wiki shares models of masonry subassemblages and entire buildings, which make use of the new macro-element. This wiki presents only the new features that were introduced in the software OpenSees by the [Earthquake Engineering and Structural Dynamics](https://eesd.epfl.ch/) (EESD) of EPFL; the general [user guide](http://opensees.berkeley.edu/wiki/index.php/OpenSees_User) is referred to for any further information.
+
+![Equivalent frame model](         OpenSees/DEVELOPER/element/cpp/Macroelement3d/wiki/images/Example_building_1.jpg       )
