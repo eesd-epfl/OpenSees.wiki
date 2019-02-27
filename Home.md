@@ -13,6 +13,8 @@ To maximise the versatility of the element and investigate various modelling ass
 * **Response at axial load failure**: after loss of lateral capacity, the loss of axial load bearing capacity can be controlled by similar drift model, if the user needs to conduct a collapse analysis.
 * **Damping models**: viscous damping models in OpenSees are available. i.e. Rayleigh damping proportional to the mass matrix and to the initial, or current (or last committed) tangent stiffness matrix. 
 
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/Example_building_1.jpg" width="700" /> <\p>
+
 In addition to the macro-element and the corresponding nD-models, the following models have been implemented in order to increase the modelling options for masonry buildings:
 
 * Unseating of beams: a frictional law to be applied through zero-length elements for floor-to-wall connections, allows modelling sliding of the floor with respect to the wall, and possible pounding or unseating of beams.
@@ -20,7 +22,7 @@ In addition to the macro-element and the corresponding nD-models, the following 
 
 Next to providing the necessary documentation as well as the input code and an executable of OpenSees that includes the newly developed element, this wiki shares models of masonry subassemblages and entire buildings, which make use of the new macro-element. This wiki presents only the new features that were introduced in the software OpenSees by the [Earthquake Engineering and Structural Dynamics](https://eesd.epfl.ch/) (EESD) of EPFL; the general [user guide](http://opensees.berkeley.edu/wiki/index.php/OpenSees_User) is referred to for any further information.
 
-<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/Example_building_1.jpg" width="700" /> <\p>
+
 
 ## Theory
 * Macroelement formulation
