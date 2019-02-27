@@ -23,4 +23,44 @@ Next to providing the necessary documentation as well as the input code and an e
 <p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/Example_building_1.jpg" width="700" /> <\p>
 
 ## Theory
+* Macroelement formulation
+* Sectional response
+* Shear response - Gambarotta–Lagomarsino model - Ibarra–Medina–Krawinkler model
+* Mass matrix
+* Drift model
 
+## OpenSees modeling commands for the macro-element
+* Node definition
+* Material/section definition
+* Macroelement definition
+* Self weight and element loads
+
+## OpenSees output commands for the macro-element
+* Element recorders
+* Sectional recorders
+* Shear interface recorders
+
+## Additional elements and material models for equivalent frame modelling of masonry buildings
+* Zero-length element definition
+* No-crushing material for wall-to-wall connections
+* Frictional material for floor-to-wall connection
+* Orthotropic elastic membrane for floors
+
+## Preprocessing
+* Plug-in for Rhino - coming soon
+
+## Postprocessing
+* Matlab and Python files for post-processing of results - coming soon
+
+## Downloads
+* Installing OpenSees on a new machine
+* Added libraries download
+* **Examples library**
+
+## License
+The work by the EESD laboratory is shared under the license CC BY 4.0.
+Link to copyright agreement of OpenSees
+
+## How to cite
+* Macro-element: Vanin F, Penna A, Beyer K (2019) "A three-dimensional macro-element for modelling of the in-plane and out-of-plane response of masonry walls," in preparation. Contact authors (francesco.vanin@epfl.ch) for a copy.
+* OpenSees: McKenna F, Scott MH, Fenves GL (2010) "Nonlinear finite element analysis software architecture using object composition," Journal of Computing in Civil Engineering, 24(1):95-107.
