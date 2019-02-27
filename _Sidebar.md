@@ -1,4 +1,4 @@
-### [https://github.com/FrancescoVanin/OpenSees/wiki](Home)
+### [Home](https://github.com/FrancescoVanin/OpenSees/wiki)
 
 ### Theory
 * Macroelement formulation
