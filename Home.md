@@ -58,5 +58,5 @@ Next to providing the necessary documentation as well as the input code and an e
 * Installing OpenSees on a new machine
 * Added libraries download
 
-# Examples library**
+# Examples library
 
