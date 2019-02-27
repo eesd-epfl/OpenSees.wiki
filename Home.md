@@ -64,10 +64,6 @@ Next to providing the necessary documentation as well as the input code and an e
 
 # Examples library
 
-<p>
-  This section shares OpenSees models that make use of the macro-element. In some cases also files for the pre- and post-processing are shared. See example description for details.
-</p>
-
 <table>
   <tr>
     <td><img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/sectional_model.JPG" width="400" /></td>
