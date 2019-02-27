@@ -1,7 +1,7 @@
 ### [Home](https://github.com/FrancescoVanin/OpenSees/wiki)
 
 ### Theory
-* Macroelement formulation
+* [Macroelement formulation](https://github.com/FrancescoVanin/OpenSees/wiki/Macroelement-formulation)
 * Sectional response
 * Shear response
 * Gambarotta–Lagomarsino model
