@@ -15,6 +15,10 @@ To maximise the versatility of the element and investigate various modelling ass
 
 <p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/Example_building_1.jpg" width="700" /> <\p>
 
+<p align="center">
+<i>Deformed shape of an example building with elements failing in-plane and out-of-plane.</i>
+</p>
+
 In addition to the macro-element and the corresponding nD-models, the following models have been implemented in order to increase the modelling options for masonry buildings:
 
 * Unseating of beams: a frictional law to be applied through zero-length elements for floor-to-wall connections, allows modelling sliding of the floor with respect to the wall, and possible pounding or unseating of beams.
@@ -60,3 +64,46 @@ Next to providing the necessary documentation as well as the input code and an e
 
 # Examples library
 
+<p>
+  This section shares OpenSees models that make use of the macro-element. In some cases also files for the pre- and post-processing are shared. See example description for details.
+</p>
+
+<table>
+  <tr>
+    <td><img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/sectional_model.JPG" width="400" /></td>
+    <td><p><b>Analytical section and fiber section response</b></p>
+Moment-curvature analysis, for different moment orientations, of a section analytically integrated or a fiber section with the same material model. Model used to produce Figure 5 in Vanin et al. (2019).</td>
+  </tr>
+  <tr>
+ <td><img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/shear_compression_model.jpg" width="400" /></td>
+    <td>
+<p><strong>Single macro-element subjected to in-plane loading</strong> </p>
+      <p>
+The model represents cyclic shear-compression tests on masonry walls. The model consists of one macro-element, subjected to a constant axial load and cyclic in-plane lateral displacements.
+      </p>
+<p> a. Cantilever (<a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/shear_compression_model.jpg">download</a>);
+      </p>
+<p> b. Double-bending (<a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/shear_compression_model.jpg">download</a>): model used to produce Figures 6 and 7 in Vanin et al. (2019).
+      </p>
+   </td> 
+  </tr>
+  <tr>
+ <td><img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/oop_examples.JPG" width="400" /></td>
+    <td>
+<p><strong>	
+Single macro-element subjected to static and dynamic out-of-plane loading</strong> </p>
+<p> a. Static out-of-plane analyses, with concentrated and distributed loads (case a, case b, case c, case d). The model was used to produce Figure 8 in Vanin et al. (2019);
+      </p>
+<p> b. Dynamic free-vibrations of a cantilever wall with distributed load. The model was used to produce Figures 9 and 10 in Vanin et al. (2019).
+      </p>
+   </td> 
+  </tr>
+  <tr>
+ <td><img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/One_way_rocking_model.jpg" width="400" /></td>
+    <td>
+<p><strong>One way rocking</strong> </p>
+<p> Model consisting of three macro-elements and zero-length elements modelling the wall-to-wall connection, subjected to dynamic free vibrations from a deformed configuration. 
+      </p>
+   </td> 
+  </tr>
+</table>
