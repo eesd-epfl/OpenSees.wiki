@@ -7,24 +7,24 @@
 * Mass matrix
 * Drift model
 
-### OpenSees modeling commands for the macro-element
+### Modelling commands
 * Node definition
 * Material/section definition
 * Macroelement definition
 * Self weight and element loads
 
-## OpenSees output commands for the macro-element
+### Output commands
 * Element recorders
 * Sectional recorders
 * Shear interface recorders
 
-## Additional elements and material models for equivalent frame modelling of masonry buildings
+### Additional libraries for equivalent frame modelling
 * Zero-length element definition
 * No-crushing material for wall-to-wall connections
 * Frictional material for floor-to-wall connection
 * Orthotropic elastic membrane for floors
 
-## Downloads
+### Downloads
 * Installing OpenSees on a new machine
-* Added libraries download
+* Libraries download
 * Examples library
