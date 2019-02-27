@@ -13,7 +13,7 @@ To maximise the versatility of the element and investigate various modelling ass
 * **Response at axial load failure**: after loss of lateral capacity, the loss of axial load bearing capacity can be controlled by similar drift model, if the user needs to conduct a collapse analysis.
 * **Damping models**: viscous damping models in OpenSees are available. i.e. Rayleigh damping proportional to the mass matrix and to the initial, or current (or last committed) tangent stiffness matrix. 
 
-<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/Example_building_1.jpg" width="700" /> <\p>
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/Example_building_1.jpg" width="550" /> <\p>
 
 <p align="center">
 <i>Deformed shape of an example building with elements failing in-plane and out-of-plane.</i>
