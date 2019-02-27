@@ -1,3 +1,5 @@
+# New macro-element for equivalent frame modelling of masonry buildings
+
 This wiki provides information on modelling unreinforced masonry buildings using the open-source software [OpenSees](http://opensees.berkeley.edu/). The buildings are modelled using an equivalent frame approach and modelling piers, spandrels and gable walls by means of the newly developed macro-element. The novelty of this macro-element lies in capturing next to the inelastic in-plane response of the masonry element also its out-of-plane response.
 
 This method aims at capturing all the main features of the dynamic response of a masonry building, through a simple modelling technique that allows performing multiple complex dynamic analyses with relatively little numerical cost. The use of equivalent frame models, for their characteristics and computational demand, is applicable both in the research community and among practitioners.
@@ -18,4 +20,7 @@ In addition to the macro-element and the corresponding nD-models, the following 
 
 Next to providing the necessary documentation as well as the input code and an executable of OpenSees that includes the newly developed element, this wiki shares models of masonry subassemblages and entire buildings, which make use of the new macro-element. This wiki presents only the new features that were introduced in the software OpenSees by the [Earthquake Engineering and Structural Dynamics](https://eesd.epfl.ch/) (EESD) of EPFL; the general [user guide](http://opensees.berkeley.edu/wiki/index.php/OpenSees_User) is referred to for any further information.
 
-![Equivalent frame model](https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/Example_building_1.jpg)
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/Example_building_1.jpg" width="700" /> <\p>
+
+## Theory
+
