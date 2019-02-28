@@ -37,16 +37,16 @@ Next to providing the necessary documentation as well as the input code and an e
 * [Mass matrix](https://github.com/FrancescoVanin/OpenSees/wiki/Mass-matrix)
 * [Drift model](https://github.com/FrancescoVanin/OpenSees/wiki/Drift-capacity-model)
 
-### OpenSees modeling commands for the macro-element
-* Node definition
-* Material/section definition
-* Macroelement definition
-* Self weight and element loads
+### Modelling commands
+* [Node definition](https://github.com/FrancescoVanin/OpenSees/wiki/Node-definition)
+* [Material/section definition](https://github.com/FrancescoVanin/OpenSees/wiki/Material-section-definition)
+* [Macroelement definition](https://github.com/FrancescoVanin/OpenSees/wiki/Macroelement-definition)
+* [Self weight and element loads](https://github.com/FrancescoVanin/OpenSees/wiki/Element-loads)
 
-### OpenSees output commands for the macro-element
-* Element recorders
-* Sectional recorders
-* Shear interface recorders
+### Output commands
+* [Element recorders](https://github.com/FrancescoVanin/OpenSees/wiki/Element-recorders)
+* [Sectional recorders](https://github.com/FrancescoVanin/OpenSees/wiki/Section-recorders)
+* [Shear interface recorders](https://github.com/FrancescoVanin/OpenSees/wiki/Shear-interface-recorders)
 
 ### Additional elements and material models for equivalent frame modelling of masonry buildings
 * Zero-length element definition
