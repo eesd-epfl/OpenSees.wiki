@@ -17,7 +17,7 @@ The model represents cyclic shear-compression tests on masonry walls. The model 
       </p>
 <p> a. <a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/OneElement_flexure.tcl">Cantilever</a>;
       </p>
-<p> b. <a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/OneElement_shear.tcl">Double-bending</a>): model used to produce Figures 6 and 7 in Vanin et al. (2019).
+<p> b. <a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/OneElement_shear.tcl">Double-bending</a>: model used to produce Figures 6 and 7 in Vanin et al. (2019).
       </p>
    </td> 
   </tr>
@@ -36,7 +36,7 @@ Single macro-element subjected to static and dynamic out-of-plane loading</stron
  <td><img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/One_way_rocking_model.jpg" width="400" /></td>
     <td>
 <p><strong>One way rocking</strong> </p>
-<p> Model consisting of three macro-elements and zero-length elements modelling the wall-to-wall connection, subjected to dynamic free vibrations from a deformed configuration. 
+<p> Model consisting of three macro-elements and zero-length elements modelling the wall-to-wall connection, subjected to <a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/OneWayRocking.zip">dynamic free-vibrations</a> from a deformed configuration. Input files and matlab files for postprocessing are provided in the .zip folder.
       </p>
    </td> 
   </tr>
