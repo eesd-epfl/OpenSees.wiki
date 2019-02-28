@@ -36,4 +36,4 @@ mass  $jNode  [expr $M*1./12.] [expr $M*1./12.] [expr $M*1./12.]  0.  0.  0.
   &nbsp;
 </p>
 
-[back to fiber section element definition](https://github.com/FrancescoVanin/OpenSees/wiki/Fibre-section-macroelement-definition)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
+[back to additional flags](https://github.com/FrancescoVanin/OpenSees/wiki/Additional-flags)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
