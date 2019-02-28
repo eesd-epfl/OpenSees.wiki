@@ -4,15 +4,11 @@
 
 * **_"force”_**: resisting forces in global coordinates (alternatively, “globalForce”, “forces”). The ordering of the 18 outputs is: forces at node I, forces at node J, internal forces (node E). All forces are expressed in the global coordinate system. In symbolic notation:
 
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/eqs/10_globalForces.JPG" width="650" /><\p>
 
 
-<p>
-  $latex q_{global}=[\begin{matrix} F_{XI},&nbsp;F_{YI},&nbsp;F_{ZI}, M_{XI}, M_{YI}, M_{ZI},&nbsp; ... \\ F_{XJ},&nbsp;F_{YJ},&nbsp;F_{ZJ}, M_{XJ}, M_{YJ}, M_{ZJ}, ...&nbsp; \\&nbsp;F_{XEA},&nbsp;F_{YEA},&nbsp;F_{ZEA}, F_{XEB}, F_{YEB}, F_{ZEB}] \end{matrix}$
-</p>
 
-<p>
-  &nbsp;
-</p>
+
 
 <ul>
   <li>&ldquo;<em><strong>drift</strong></em>&rdquo;: two-element vector containing the current element drifts respectively, in shear and flexure. Does not correspond exactly to the recorder in Tremuri, as this gives the current value and the maximum value reached in the loading history. The latter output in OpenSees can be asked through an &ldquo;<a href="http://opensees.berkeley.edu/wiki/index.php/ElementEnvelopeRecorder">EnvelopeElement&rdquo; recorder</a> or obtained in post-processing.</li>
