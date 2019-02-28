@@ -15,9 +15,9 @@
       <p>
 The model represents cyclic shear-compression tests on masonry walls. The model consists of one macro-element, subjected to a constant axial load and cyclic in-plane lateral displacements.
       </p>
-<p> a. Cantilever (<a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/shear_compression_model.jpg">download</a>);
+<p> a. Cantilever (<a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/OneElement_flexure.tcl">download</a>);
       </p>
-<p> b. Double-bending (<a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/shear_compression_model.jpg">download</a>): model used to produce Figures 6 and 7 in Vanin et al. (2019).
+<p> b. Double-bending (<a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/OneElement_shear.tcl">download</a>): model used to produce Figures 6 and 7 in Vanin et al. (2019).
       </p>
    </td> 
   </tr>
