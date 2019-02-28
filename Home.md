@@ -52,7 +52,7 @@ Next to providing the necessary documentation as well as the input code and an e
 * Zero-length element definition
 * No-crushing material for wall-to-wall connections
 * Frictional material for floor-to-wall connection
-* Orthotropic elastic membrane for floors
+* [Orthotropic elastic membrane for floors](https://github.com/FrancescoVanin/OpenSees/wiki/Orthotropic-membrane)
 
 ### Preprocessing
 * Plug-in for Rhino - coming soon
