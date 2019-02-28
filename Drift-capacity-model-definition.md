@@ -49,9 +49,9 @@ A constant drift capacity for all axial load ratios is obtained through the simp
 ```
 -driftShear $driftS -driftFlexure $driftF 
 ```
-
-
+<p>
 The loss of axial load bearing capacity can be modelled as well through a drift criterion. It is assumed that the drift criterion governing the axial collapse can be obtained multiplying the drift criterion related to the loss of lateral force capacity by a factor <em>&#945<sub>ACHC</sub></em> defined as:
+</p>
 
 ```
 -AxialCollapseRatio $alphaAC_HC 
