@@ -1,3 +1,5 @@
+## Fibre section + Gambarotta-Lagomarsino shear model
+
 The sectional response of the macroelement can also be assigned through a generic fibre section model, which needs to be defined before the element declaration. If a standard [Gambarotta-Lagomarsino model](https://github.com/FrancescoVanin/OpenSees/wiki/Gambarotta-Lagomarsino-model) is used for shear, the input string is as follows:
 
 ```
@@ -20,6 +22,8 @@ The sectional response of the macroelement can also be assigned through a generi
       <td>tag of the section model for the end interface</td>
     </tr>
 </table>
+
+## Fibre section + uncoupled shear model
 
 <p>
   If, otherwise, the user wants to apply a generic phenomenological law for shear, in combination with a fiber section model for the flexural interfaces, a different input structure can be used. The generic shear model specified here can be any <em><strong>uniaxial</strong></em> material model, whose response will be <strong><em>uncoupled</em></strong> from the axial forces applied to the element.&nbsp;
