@@ -1,1 +1,11 @@
-fdfgs
+All information about the installation of OpenSees on a new machine can be found in the [OpenSees website](http://opensees.berkeley.edu/OpenSees/user/download.php) via [registration](http://opensees.berkeley.edu/community/ucp.php?mode=register). The binaries of the developed libraries provided here were compiled for the 64-bit version. 
+
+For the use of sectional models implemented here ([noTensionSection3d](https://github.com/FrancescoVanin/OpenSees/wiki/Material-section-definition#tremuri-section-model), [OrthotropicMembraneSection](https://github.com/FrancescoVanin/OpenSees/wiki/Orthotropic-membrane)) it is neccessary to download the [OpenSees executable](https://github.com/FrancescoVanin/OpenSees/blob/master/Win64/bin/OpenSees.exe) here. The binary of a 64-bit version built for a Windows machine is provided. 
+
+The download of the whole source code is not required unless it is necessary to build a new executable. 
+
+<p>
+  &nbsp;
+</p>
+
+[home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
