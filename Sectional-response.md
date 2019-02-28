@@ -4,6 +4,8 @@ The implementation of the macroelement allows for the use of any sectional model
 
 <p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/scheme_section_2.jpg" width="420" /><\p>
 
+However, in order to keep the simplicity of the macroelement formulation proposed in [Penna et al. (2014)](https://onlinelibrary.wiley.com/doi/abs/10.1002/eqe.2335), which makes use of an analytically integrated section modelling the rocking response, a specific sectional model was implemented. Such sectional model provides a direct relation between sectional deformations and forces of a rectangular section, without a numerical integration of a fibre response, postulating that the material has zero tensile strength and limited compressive strength.
+
 The coupled response for in-plane and out-of-plane rocking is exact if no compressive damage occurs, resulting in a nonlinear elastic model. The sectional response in absence of compressive damage is obtained by analytical integration of the stresses in the compressed part of the section, possible as long as the material response is linear elastic in compression. A nonlinear correction term is applied to account in simplified manner for the crushing of the material. The material model that is postulated features no softening once the maximum strength is attained, infinite ductility and unloading to the origin.
 
 The response under different angles of roation of such section model is reported in the figure.
