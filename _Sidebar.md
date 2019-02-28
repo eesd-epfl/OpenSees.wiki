@@ -27,6 +27,6 @@
 * [Orthotropic elastic membrane for floors](https://github.com/FrancescoVanin/OpenSees/wiki/Orthotropic-membrane)
 
 ### Downloads
-* Installing OpenSees on a new machine
+* [Installing OpenSees on a new machine](https://github.com/FrancescoVanin/OpenSees/wiki/Installing-OpenSees)
 * Libraries download
 * [Examples library](https://github.com/FrancescoVanin/OpenSees/wiki/Examples-library)
