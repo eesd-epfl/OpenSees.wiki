@@ -10,8 +10,8 @@
 * [Drift model](https://github.com/FrancescoVanin/OpenSees/wiki/Drift-capacity-model)
 
 ### Modelling commands
-* Node definition
-* Material/section definition
+* [Node definition](https://github.com/FrancescoVanin/OpenSees/wiki/Node-definition)
+* [Material/section definition](https://github.com/FrancescoVanin/OpenSees/wiki/Material-section-definition)
 * Macroelement definition
 * Self weight and element loads
 
