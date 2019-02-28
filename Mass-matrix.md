@@ -1,1 +1,1 @@
-sgsdfg
+https://github.com/FrancescoVanin/OpenSees/wiki/Mass-matrix
