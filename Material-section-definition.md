@@ -79,6 +79,8 @@ section Fiber $tagSection -GJ $GJ {
 
 Any other fibre section type defined in OpenSees can be used (circular, polygonal, etc.) and it can be equipped with single reinforcement fibres for modelling reinforced masonry or elements retrofitted through application of FRP layers or lime/concrete jacketing.
 
+<img alt="" src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/compressive.jpg" height=225 />
+
 ## Tremuri section model
 
 <p>
