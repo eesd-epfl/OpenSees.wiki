@@ -16,9 +16,9 @@
 * [Self weight and element loads](https://github.com/FrancescoVanin/OpenSees/wiki/Element-loads)
 
 ### Output commands
-* Element recorders
-* Sectional recorders
-* Shear interface recorders
+* [Element recorders](https://github.com/FrancescoVanin/OpenSees/wiki/Element-recorders)
+* [Sectional recorders](https://github.com/FrancescoVanin/OpenSees/wiki/Section-recorders)
+* [Shear interface recorders](https://github.com/FrancescoVanin/OpenSees/wiki/Shear-interface-recorders)
 
 ### Additional libraries for equivalent frame modelling
 * Zero-length element definition
