@@ -1,4 +1,4 @@
-### Distributed loads
+## Distributed loads
 
 Distributed element loads can be applied to the element through the standard command of OpenSees, as for beam elements, as:
 
@@ -28,8 +28,12 @@ Where:
     </tr>
 </table>
 
+<p>
+  &nbsp;
+</p>
 
-### Self-weight
+
+## Self-weight
 
 With a similar syntax, also a mass-proportional load can be applied as a distributed load along the axis of the element. The mass of the element (passed through the flags -density or -mass) is considered to compute the self weight. The direction and intensity of the gravity vector is passed as input.
 
