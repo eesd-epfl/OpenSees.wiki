@@ -29,11 +29,13 @@ Next to providing the necessary documentation as well as the input code and an e
 
 
 ### Theory
-* Macroelement formulation
-* Sectional response
-* Shear response - Gambarotta–Lagomarsino model - Ibarra–Medina–Krawinkler model
-* Mass matrix
-* Drift model
+* [Macroelement formulation](https://github.com/FrancescoVanin/OpenSees/wiki/Macroelement-formulation)
+* [Sectional response](https://github.com/FrancescoVanin/OpenSees/wiki/Sectional-response)
+* [Shear response](https://github.com/FrancescoVanin/OpenSees/wiki/Shear-response)
+* [Gambarotta–Lagomarsino model](https://github.com/FrancescoVanin/OpenSees/wiki/Gambarotta-Lagomarsino-model)
+* [Ibarra–Medina–Krawinkler model](https://github.com/FrancescoVanin/OpenSees/wiki/Ibarra-Medina-Krawinkler-model)
+* [Mass matrix](https://github.com/FrancescoVanin/OpenSees/wiki/Mass-matrix)
+* [Drift model](https://github.com/FrancescoVanin/OpenSees/wiki/Drift-capacity-model)
 
 ### OpenSees modeling commands for the macro-element
 * Node definition
