@@ -1,0 +1,3 @@
+When not directly simulated by the adopted sectional models, the loss of lateral force capacity for increasing drift demand can be captures through appropriate drift models attached to the macroelement. Such models impose force-drop, prescribed by the user, after a drift criterion is attained, defined differently for flexural and shear flailure modes. 
+
+The two shear drift δSH and shear drift δFL are defined as a function of the [basic displacements] as:
