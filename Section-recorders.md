@@ -61,5 +61,5 @@ recorder Element -file "fName2" -ele $eTag section 3 crushing 5 `
 </p>
 
 
-[to section recorders](https://github.com/FrancescoVanin/OpenSees/wiki/Material-section-definition) / [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
+[to shear interface recorders](https://github.com/FrancescoVanin/OpenSees/wiki/Shear-interface-recorders) / [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
 
