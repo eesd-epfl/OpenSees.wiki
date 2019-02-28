@@ -24,7 +24,7 @@
 * Zero-length element definition
 * No-crushing material for wall-to-wall connections
 * Frictional material for floor-to-wall connection
-* Orthotropic elastic membrane for floors
+* [Orthotropic elastic membrane for floors](https://github.com/FrancescoVanin/OpenSees/wiki/Orthotropic-membrane)
 
 ### Downloads
 * Installing OpenSees on a new machine
