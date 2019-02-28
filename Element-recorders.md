@@ -4,42 +4,31 @@
 
 * **_"force”_**: resisting forces in global coordinates (alternatively, “globalForce”, “forces”). The ordering of the 18 outputs is: forces at node I, forces at node J, internal forces (node E). All forces are expressed in the global coordinate system. In symbolic notation:
 
-<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/eqs/10_globalForces.JPG" width="650" /><\p>
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/eqs/10_globalForces.JPG" width="350" /><\p>
 
 
+* **_"basicForces”_**: basic (interface) forces. The ordering of the 12 outputs is: axial force and moments at the first section, including torsional response, axial force and moments at the second and third section, shear interface responses. All forces are expressed in local coordinate system. In symbolic notation:
 
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/eqs/10_localForces.JPG" width="550" /><\p>
 
+* **_“drift”_**: two-element vector containing the current element drifts respectively, in shear and flexure. Does not correspond exactly to the recorder in Tremuri, as this gives the current value and the maximum value reached in the loading history. The latter output in OpenSees can be asked through an [“EnvelopeElement” recorder](http://opensees.berkeley.edu/wiki/index.php/ElementEnvelopeRecorder) or obtained in post-processing.
 
-<ul>
-  <li>&ldquo;<em><strong>drift</strong></em>&rdquo;: two-element vector containing the current element drifts respectively, in shear and flexure. Does not correspond exactly to the recorder in Tremuri, as this gives the current value and the maximum value reached in the loading history. The latter output in OpenSees can be asked through an &ldquo;<a href="http://opensees.berkeley.edu/wiki/index.php/ElementEnvelopeRecorder">EnvelopeElement&rdquo; recorder</a> or obtained in post-processing.</li>
-</ul>
 
 <p>
   &nbsp;
 </p>
 
-<p>
-  &nbsp;
-</p>
+```
+# element output 
+recorder Element  -file "fName1" -time -ele $eTag force   
+recorder Element  -file "fName2" -time -ele $eTag forceLocal  
+recorder Element  -file "fName3" -time -ele $eTag drift  
+```
 
-<div style="background:#eee; border:1px solid #ccc; padding:5px 10px">
-  <span style="font-size:12px"><span style="font-family:courier new,courier,monospace"><span class="marker"><span style="color:#008000"># element output</span><span style="color:#FF8C00">&nbsp;</span><br />
-  recorder Element&nbsp; <span style="color:#B22222">-file</span> <strong>&quot;fName1&quot;</strong> <span style="color:#B22222">-time -ele</span> <span style="color:#808080">$eTag</span> force&nbsp;&nbsp;<span style="color:#FF8C00">&nbsp;</span><br />
-  recorder Element&nbsp; <span style="color:#B22222">-file</span> <strong>&quot;fName2&quot;</strong> <span style="color:#B22222">-time -ele</span> <span style="color:#808080">$eTag</span> forceLocal<span style="color:#808080">&nbsp;&nbsp;</span><br />
-  recorder Element&nbsp; <span style="color:#B22222">-file</span> <strong>&quot;fName3&quot;</strong> <span style="color:#B22222">-time -ele</span> <span style="color:#808080">$eTag</span> drift<span style="color:#808080">&nbsp;&nbsp;</span> </span></span></span>
-</div>
-
-<p>
-  &nbsp;
-</p>
 
 <p>
   &nbsp;
 </p>
 
-<p>
-  <strong><a href="https://wiki.epfl.ch/openseesmasonry/sectional-recorders">to section recorders</a>&nbsp; &nbsp;/&nbsp; &nbsp;<a href="https://wiki.epfl.ch/openseesmasonry">home</a></strong>&nbsp;
-</p>
 
-
-[back to macroelement definition](https://github.com/FrancescoVanin/OpenSees/wiki/Macroelement-definition) / [to flags definition](https://github.com/FrancescoVanin/OpenSees/wiki/Additional-flags) / [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
+[to section recorders](https://github.com/FrancescoVanin/OpenSees/wiki/Material-section-definition) / [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
