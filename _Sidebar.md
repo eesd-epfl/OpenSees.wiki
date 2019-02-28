@@ -6,7 +6,7 @@
 * [Shear response](https://github.com/FrancescoVanin/OpenSees/wiki/Shear-response)
 * [Gambarotta–Lagomarsino model](https://github.com/FrancescoVanin/OpenSees/wiki/Gambarotta-Lagomarsino-model)
 * [Ibarra–Medina–Krawinkler model](https://github.com/FrancescoVanin/OpenSees/wiki/Ibarra-Medina-Krawinkler-model)
-* Mass matrix
+* [Mass matrix](https://github.com/FrancescoVanin/OpenSees/wiki/Mass-matrix)
 * Drift model
 
 ### Modelling commands
