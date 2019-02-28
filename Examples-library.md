@@ -28,7 +28,7 @@ The model represents cyclic shear-compression tests on masonry walls. The model 
 Single macro-element subjected to static and dynamic out-of-plane loading</strong> </p>
 <p> a. Static out-of-plane analyses, with concentrated and distributed loads (<a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/OneElement_OOP_case1.tcl">case a</a>, <a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/OneElement_OOP_case2.tcl">case b</a>, <a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/OneElement_OOP_case3.tcl">case c</a>, <a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/OneElement_OOP_case4.tcl">case d</a>). The model was used to produce Figure 8 in Vanin et al. (2019);
       </p>
-<p> b. Dynamic free-vibrations of a cantilever wall with distributed load. The model was used to produce Figures 9 and 10 in Vanin et al. (2019).
+<p> b. <a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/OneElement_OOP_freeVibrations.zip">Dynamic free-vibrations</a> of a cantilever wall with distributed load. The model was used to produce Figures 9 and 10 in Vanin et al. (2019).
       </p>
    </td> 
   </tr>
