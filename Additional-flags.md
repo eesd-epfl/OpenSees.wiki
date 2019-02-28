@@ -25,4 +25,4 @@ Otherwise, the set {1/6, 2/3, 1/6} is the default. The latter, equivalent to a G
 </p>
 
 
-[back to macroelement definition](https://github.com/FrancescoVanin/OpenSees/wiki/Macroelement-definition) / [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
+[back to macroelement definition](https://github.com/FrancescoVanin/OpenSees/wiki/Macroelement-definition) [to element loads](https://github.com/FrancescoVanin/OpenSees/wiki/Element-loads) / [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
