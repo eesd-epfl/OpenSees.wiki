@@ -57,9 +57,6 @@ As the tensile strength is zero, the element can give convergence issues, or non
 
 The shear model that is applied is the [Gambarotta-Lagomarsino model](https://github.com/FrancescoVanin/OpenSees/wiki/Gambarotta-Lagomarsino-model) as implemented in Tremuri. The shear area is assumed equal to the entire gross sectional area.
 
-The displacement capacity of the element is defined by the two collapse drifts in flexure and shear failure mode. After the collapse displacement is attained, the lateral capacity of the macrolement is set to zero, while the vertical load-carrying capacity is kept indefinitely. This assumption must be considered when processing the results of a collapse analysis, as experimental evidence shows that also the vertical load-bearing capacity is usually lost short after the loss of lateral force capacity.
-
-
 <p>
   &nbsp;
 </p>
