@@ -72,5 +72,5 @@ The input file for obtaining these figures can be [downloaded here](https://gith
   &nbsp;
 </p>
 
-[back to fiber section element definition](https://github.com/FrancescoVanin/OpenSees/wiki/Standard-element-definition)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
+[back to fiber section element definition](https://github.com/FrancescoVanin/OpenSees/wiki/Fibre-section-macroelement-definition)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
 
