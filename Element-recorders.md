@@ -30,4 +30,4 @@ recorder Element  -file "fName3" -time -ele $eTag drift
 </p>
 
 
-[to section recorders](https://github.com/FrancescoVanin/OpenSees/wiki/Material-section-definition) / [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
+[to section recorders](https://github.com/FrancescoVanin/OpenSees/wiki/section-recorders) / [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
