@@ -38,7 +38,7 @@ The section model defines only the membrane stiffness components, providing zero
 
 There is no possibility to pass to the material model an orientation of its material axes. Therefore, this orientation depends on the correct definition of the shell element, which imposes the material axes 1 and 2. Axis 1 is in the “average” of the directions defined by the vectors IJ and LK; axis 2 is in the perpendicular direction in the element plane.
 
-<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/floor.jpg" width="380" /><\p>
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/floor.jpg" width="350" /><\p>
 
 
 <p>
