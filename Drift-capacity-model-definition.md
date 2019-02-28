@@ -35,8 +35,20 @@ Where:
 ```
 -driftShear 0.0 0.015  0.3 0.003  1.0 -driftFlexure  0.0 0.015  0.3 0.003 1.0
 ```
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/driftModel.JPG" width="350" /><\p>
+
+<p>
+Such model, which is given as an example and is not meant to be extended directly to other masonry typologies, is&nbsp;defined imposing <em>&#946</em>=1 and a function in the form:
+</p>
 
 
+<p>
+  &nbsp;
+</p>
+
+<p>
+  &nbsp;
+</p>
 
 
 [back to macroelement definition](https://github.com/FrancescoVanin/OpenSees/wiki/Macroelement-definition) / [to flags definition](https://github.com/FrancescoVanin/OpenSees/wiki/Additional-flags) / [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
