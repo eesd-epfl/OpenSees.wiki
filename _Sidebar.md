@@ -5,7 +5,7 @@
 * [Sectional response](https://github.com/FrancescoVanin/OpenSees/wiki/Sectional-response)
 * [Shear response](https://github.com/FrancescoVanin/OpenSees/wiki/Shear-response)
 * [Gambarotta–Lagomarsino model](https://github.com/FrancescoVanin/OpenSees/wiki/Gambarotta-Lagomarsino-model)
-* Ibarra–Medina–Krawinkler model
+* [Ibarra–Medina–Krawinkler model](https://github.com/FrancescoVanin/OpenSees/wiki/Ibarra-Medina-Krawinkler-model)
 * Mass matrix
 * Drift model
 
