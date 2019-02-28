@@ -6,7 +6,7 @@
   <tr>
     <td><img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/sectional_model.JPG" width="400" /></td>
     <td><p><b>Analytical section and fiber section response</b></p>
-[Moment-curvature analysis](https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/MomentCurvature_rotated.tcl), for different moment orientations, of a section analytically integrated or a fiber section with the same material model. Model used to produce Figure 5 in Vanin et al. (2019).</td>
+<a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/MomentCurvature_rotated.tcl">Moment-curvature analysis</a>, for different moment orientations, of a section analytically integrated or a fiber section with the same material model. Model used to produce Figure 5 in Vanin et al. (2019).</td>
   </tr>
   <tr>
  <td><img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/shear_compression_model.jpg" width="400" /></td>
