@@ -16,6 +16,70 @@ The material model postulated in Tremuri has zero tensile strength and a damage 
 ```
 uniaxialMaterial CompressionDamage1d   $uniMatTag   $E   $fc
 ```
+<p>
+  Parameters:
+</p>
+
+<table>
+    <tr>
+      <td>uniMatTag</td>
+      <td>tag of the uniaxial material (integer)</td>
+    </tr>
+    <tr>
+      <td>E</td>
+      <td>Young’s modulus of masonry</td>
+    </tr>
+    <tr>
+      <td>fc</td>
+      <td>compressive strength (positive value)</td>
+    </tr>
+</table>
+
+Any set of consistent units can be used. A rectangular patch of fibres can be defined through:
+
+```
+section Fiber $tagSection -GJ $GJ {
+     patch rect $matTag $nFibersIP $nFibersOOP \
+     [expr -$L/2.] [expr -$t/2.] [expr $L/2.] [expr $t/2.]  }
+```
+<p>
+  Where:
+</p>
+
+<table>
+    <tr>
+      <td>tagSection</td>
+      <td>tag of the sectional model</td>
+    </tr>
+    <tr>
+      <td>matTag</td>
+      <td>tag of the uniaxial material assigned to the patch of fibres</td>
+    </tr>
+    <tr>
+      <td>GJ</td>
+      <td>Torsional stiffness of the section (optional)</td>
+    </tr>
+    <tr>
+      <td>nFibersIP</td>
+      <td>number of fibres in the in-plane direction (<em>y</em> local axis)</td>
+    </tr>
+    <tr>
+      <td>nFibersOOP</td>
+      <td>number of fibres in the out-of-plane direction (<em>z</em> local axis)</td>
+    </tr>
+    <tr>
+      <td>L</td>
+      <td>length of the section (dimension in local direction <em>y</em>)</td>
+    </tr>
+    <tr>
+      <td>t</td>
+      <td>thickness of the section (dimension in local direction <em>z</em>)</td>
+    </tr>
+</table>
+
+Any other fibre section type defined in OpenSees can be used (circular, polygonal, etc.) and it can be equipped with single reinforcement fibres for modelling reinforced masonry or elements retrofitted through application of FRP layers or lime/concrete jacketing.
+
+## Tremuri section model
 
 <p>
   &nbsp;
