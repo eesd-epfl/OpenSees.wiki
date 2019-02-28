@@ -53,7 +53,7 @@ If the user is interested to a particular “slice” <em>i</em> in which the se
 ```
 # only for NoTensionSection3d    
 recorder Element -file "fName1" -ele $eTag section   crushing  
-recorder Element -file "fName2" -ele $eTag section 3 crushing 5 `
+recorder Element -file "fName2" -ele $eTag section 3 crushing 5
 ```
 
 <p>
