@@ -25,6 +25,13 @@ It allows capturing in a simplified manner the geometrical nonlinear effects, in
 
 Through proper sectional models one can express sectional forces and stiffness, and express them with reference to the local reference system. 
 
+<p>
+  &nbsp;
+</p>
+
+
+[to sectional response](https://github.com/FrancescoVanin/OpenSees/wiki/Sectional-response)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
+
 
 
 
