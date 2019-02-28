@@ -12,7 +12,7 @@
 ### Modelling commands
 * [Node definition](https://github.com/FrancescoVanin/OpenSees/wiki/Node-definition)
 * [Material/section definition](https://github.com/FrancescoVanin/OpenSees/wiki/Material-section-definition)
-* Macroelement definition
+* [Macroelement definition](https://github.com/FrancescoVanin/OpenSees/wiki/Macroelement-definition)
 * Self weight and element loads
 
 ### Output commands
