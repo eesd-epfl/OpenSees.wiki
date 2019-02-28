@@ -13,3 +13,10 @@ The response under different angles of roation of such section model is reported
 As a consequence of the formulation of the element and of the applied sectional model, the response of the element when subjected to an out-of-plane&nbsp;constant acceleration profile approximates the rocking rigid-body solution, when <em>P-&Delta;</em> effects are accounted for.
 
 <p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/OOP_houssner.JPG" width="580" /><\p>
+
+<p>
+  &nbsp;
+</p>
+
+
+[to shear response](https://github.com/FrancescoVanin/OpenSees/wiki/Shear-response)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
