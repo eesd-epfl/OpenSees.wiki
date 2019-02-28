@@ -19,6 +19,12 @@ The element is defined by three nodes, located at the extremities and at mid-hei
 From the vector of local displacements the 11 displacements defining the shear deformations of the panels and the displacements at the zero-length sections (<b><i>u<sub>basic</sub></i></b>) can be obtained through compatibility equations. To avoid the complexity of the co-rotational formulation, still accounting for second-order effects for moderate displacements, a <i>p-&#916</i> formulation can be obtained through a second-order Taylor-series expansion of exact compatibility equations.
 </p>
 
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/eqs/02_uBasic.JPG" width="400" /><\p>
+
+It allows capturing in a simplified manner the geometrical nonlinear effects, in particular the second-order effects that govern the out-of-plane response of a masonry wall. It is applicable in moderate displacements range, as the formulation is not exact; normally it is however adequate up to the loss of out-of-plane stability of masonry walls with typical aspect ratios. It requires the update of the compatibility matrix of each element at every displacement update, but does not introduce further complications.
+
+Through proper sectional models one can express sectional forces and stiffness, and express them with reference to the local reference system. 
+
 
 
 
