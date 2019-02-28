@@ -45,4 +45,4 @@ There is no possibility to pass to the material model an orientation of its mate
   &nbsp;
 </p>
 
-[to section recorders](https://github.com/FrancescoVanin/OpenSees/wiki/section-recorders) / [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
+[home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
