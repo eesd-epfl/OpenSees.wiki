@@ -28,5 +28,5 @@
 
 ### Downloads
 * [Installing OpenSees on a new machine](https://github.com/FrancescoVanin/OpenSees/wiki/Installing-OpenSees)
-* Libraries download
+* [Libraries download](https://github.com/FrancescoVanin/OpenSees/wiki/Libraries-download)
 * [Examples library](https://github.com/FrancescoVanin/OpenSees/wiki/Examples-library)
