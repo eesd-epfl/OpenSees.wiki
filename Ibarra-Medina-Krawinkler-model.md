@@ -8,8 +8,11 @@ However, if cyclic degradation phenomena are not accounted for, the whole respon
 
 
 ```
-uniaxialMaterial ModIMKPeakOriented $matTag $G $as $as $Vy -$Vy $Lambda_S $Lambda_C $Lambda_A $Lambda_K \
-`$c_S $c_C $c_A $c_K $theta_p $theta_p $theta_pc $theta_pc $Res $Res $theta_u $theta_u $D $D
+uniaxialMaterial ModIMKPeakOriented $matTag $G $as $as $Vy -$Vy \
+                                    $Lambda_S $Lambda_C $Lambda_A $Lambda_K \
+                                    $c_S $c_C $c_A $c_K \
+                                    $theta_p $theta_p $theta_pc $theta_pc  \
+                                    $Res $Res $theta_u $theta_u $D $D
 ```
 <p>
   Where:
@@ -64,4 +67,10 @@ If the backbone is defined in terms of maximum force <em>V<sub>max</sub></em>, f
 
 The input file for obtaining these figures can be [downloaded here](https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/OneElement_shear_Generic.tcl). The definition of all parameters of the shear model is given in the input file as a function of the parameters defining the standard shear model of the macroelement.
 
+
+<p>
+  &nbsp;
+</p>
+
+[back to fiber section element definition](https://github.com/FrancescoVanin/OpenSees/wiki/Standard-element-definition)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
 
