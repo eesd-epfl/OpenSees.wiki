@@ -79,13 +79,58 @@ section Fiber $tagSection -GJ $GJ {
 
 Any other fibre section type defined in OpenSees can be used (circular, polygonal, etc.) and it can be equipped with single reinforcement fibres for modelling reinforced masonry or elements retrofitted through application of FRP layers or lime/concrete jacketing.
 
-<img alt="" src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/compressive.jpg" height=225 />
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/compressive.jpg" width="300" /> <\p>
+
 
 ## Tremuri section model
 
+The analytically-solved [sectional model](https://github.com/FrancescoVanin/OpenSees/wiki/Sectional-response), equivalent to the model implemented in Tremuri, in terms of in-plane response, can be used without the explicit definition of a tagged sectional model. If, for other reasons, a section model of this kind has to be defined, the input format is as follows (being it a section ForceDeformation model it cannot be provided through a library - download a 64bit OpenSees binary [here](https://github.com/FrancescoVanin/OpenSees/blob/master/Win64/bin/OpenSees.exe) compiled for Windows or build your own).
+
+```
+section NoTensionSection3d $secTag $E $G $L $t $J $fc $numSlices
+```
 <p>
-  &nbsp;
+  Where:
 </p>
 
+<table>
+    <tr>
+      <td>secTag</td>
+      <td>tag of the sectional model</td>
+    </tr>
+    <tr>
+      <td>E</td>
+      <td>elastic modulus of masonry</td>
+    </tr>
+    <tr>
+      <td>G</td>
+      <td>shear modulus (used only for the torsional response)</td>
+    </tr>
+    <tr>
+      <td>t</td>
+      <td>thickness of the section (dimension in local direction <em>z</em>)</td>
+    </tr>
+    <tr>
+      <td>L</td>
+      <td>length of the section (dimension in local direction <em>y</em>)</td>
+    </tr>
+    <tr>
+      <td>J</td>
+      <td>torsional modulus of the section (input -1 to use the torsional modulus of a rectangular section)</td>
+    </tr>
+    <tr>
+      <td>fc</td>
+      <td>compressive strength</td>
+    </tr>
+    <tr>
+      <td>numSlices</td>
+      <td>number of slices considered to calculate the crushing correction, optional (default: 5)</td>
+    </tr>
+</table>
 
-[to material/section definition](https://github.com/FrancescoVanin/OpenSees/wiki/Material-section-definition)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/crushing_scheme.jpg" width="650" /> <\p>
+
+
+
+
+[to element definition](https://github.com/FrancescoVanin/OpenSees/wiki/Macroelement-definition)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
