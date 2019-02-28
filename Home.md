@@ -61,8 +61,8 @@ Next to providing the necessary documentation as well as the input code and an e
 * Matlab and Python files for post-processing of results - coming soon
 
 ### Downloads
-* Installing OpenSees on a new machine
-* Added libraries download
+* [Installing OpenSees on a new machine](https://github.com/FrancescoVanin/OpenSees/wiki/Installing-OpenSees)
+* [Libraries download](https://github.com/FrancescoVanin/OpenSees/wiki/Libraries-download)
 
 ## Examples library
 
