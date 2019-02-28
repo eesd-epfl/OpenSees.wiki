@@ -45,13 +45,21 @@ The orientation of the section is defined by the out-of-plane vector. The in-pla
 The sectional properties can be assigned following different input structures:
 
 * [Standard definition](https://github.com/FrancescoVanin/OpenSees/wiki/Standard-element-definition)
+* [Tremuri-equivalent definition](https://github.com/FrancescoVanin/OpenSees/wiki/Tremuri-equivalent-definition)
+* [Generic fibre section](https://github.com/FrancescoVanin/OpenSees/wiki/Fibre-section-macroelement-definition)
+* [Generic sectional models](https://github.com/FrancescoVanin/OpenSees/wiki/Generic-sectional-models)
 
+Additional flags can be added to specify further options:
 
+* [Drift models for loss of lateral load and axial force capacity](https://github.com/FrancescoVanin/OpenSees/wiki/Drift-capacity-model-definition)
+* [Additional flags](https://github.com/FrancescoVanin/OpenSees/wiki/Additional-flags)
 
-
+<p>
+  &nbsp;
+</p>
 <p>
   &nbsp;
 </p>
 
 
-[to material/section definition](https://github.com/FrancescoVanin/OpenSees/wiki/Material-section-definition)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
+[home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
