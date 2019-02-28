@@ -2,7 +2,7 @@
 
 ### Theory
 * [Macroelement formulation](https://github.com/FrancescoVanin/OpenSees/wiki/Macroelement-formulation)
-* Sectional response
+* [Sectional response](https://github.com/FrancescoVanin/OpenSees/wiki/Sectional-response)
 * [Shear response](https://github.com/FrancescoVanin/OpenSees/wiki/Shear-response)
 * Gambarotta–Lagomarsino model
 * Ibarra–Medina–Krawinkler model
