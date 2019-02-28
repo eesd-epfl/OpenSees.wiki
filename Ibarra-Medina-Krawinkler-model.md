@@ -57,3 +57,11 @@ uniaxialMaterial ModIMKPeakOriented $matTag $G $as $as $Vy -$Vy $Lambda_S $Lambd
 <p>
 If the backbone is defined in terms of maximum force <em>V<sub>max</sub></em>, force at cracking <em>V<sub>y</sub></em> (which can be assumed equal, if no indication is available, to <em>V<sub>max</sub></em>), and drifts at peak force <em>&#948<sub>max</sub></em> and drift at a force drop <em>&#958</em>, <em>&#948<sub>u</sub></em>, with <em>&#958</em> usually assumed equal to 20%. These parameters are defined as (for a height <em>h</em> of the element):
 </p>
+
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/eqs/07_IMK_translation.JPG" height="120" /><\p>
+
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/shear_envelope_IMK.jpg" width="650" /><\p>
+
+The input file for obtaining these figures can be [downloaded here](https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/OneElement_shear_Generic.tcl). The definition of all parameters of the shear model is given in the input file as a function of the parameters defining the standard shear model of the macroelement.
+
+
