@@ -7,7 +7,7 @@
 * [Gambarotta–Lagomarsino model](https://github.com/FrancescoVanin/OpenSees/wiki/Gambarotta-Lagomarsino-model)
 * [Ibarra–Medina–Krawinkler model](https://github.com/FrancescoVanin/OpenSees/wiki/Ibarra-Medina-Krawinkler-model)
 * [Mass matrix](https://github.com/FrancescoVanin/OpenSees/wiki/Mass-matrix)
-* Drift model
+* [Drift model](https://github.com/FrancescoVanin/OpenSees/wiki/Drift-capacity-model)
 
 ### Modelling commands
 * Node definition
