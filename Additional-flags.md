@@ -15,3 +15,14 @@ It cannot be used in combination with the "custom" definition of the macroelemen
 Multiplied by the element height, these weights constitute a characteristic length that can be considered when regularising the response, if softening materials are assigned to a fibre section model.
 Defaults depend on the type of element that is created: when Tremuri-equivalent or fiber section definitions are used, the set {0.495, 0.01, 0.495} is set to replicate the response of the Tremuri macroelement.
 Otherwise, the set {1/6, 2/3, 1/6} is the default. The latter, equivalent to a Gauss-Lobatto integration scheme, ensures the exact integration of polynomials of order 3. As a consequence, rotations and displacements of a quadratic curvature profile, including the elastic linear solution, are integrated exactly. The provided solution is equivalent to the one of a force-based nonlinear beam with three integration points. 
+
+<p>
+  &nbsp;
+</p>
+
+<p>
+  &nbsp;
+</p>
+
+
+[back to macroelement definition](https://github.com/FrancescoVanin/OpenSees/wiki/Macroelement-definition) / [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
