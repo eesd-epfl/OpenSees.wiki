@@ -4,7 +4,7 @@
 * [Macroelement formulation](https://github.com/FrancescoVanin/OpenSees/wiki/Macroelement-formulation)
 * [Sectional response](https://github.com/FrancescoVanin/OpenSees/wiki/Sectional-response)
 * [Shear response](https://github.com/FrancescoVanin/OpenSees/wiki/Shear-response)
-* Gambarotta–Lagomarsino model
+* [Gambarotta–Lagomarsino model](https://github.com/FrancescoVanin/OpenSees/wiki/Gambarotta-Lagomarsino-model)
 * Ibarra–Medina–Krawinkler model
 * Mass matrix
 * Drift model
