@@ -4,7 +4,7 @@
 
 <table>
   <tr>
-    <td><img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/sectional_model.JPG" width="400" /></td>
+    <td><img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/sectional_model.JPG" width=450 /></td>
     <td><p><b>Analytical section and fiber section response</b></p>
 <a href="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/examples/MomentCurvature_rotated.tcl">Moment-curvature analysis</a>, for different moment orientations, of a section analytically integrated or a fiber section with the same material model. Model used to produce Figure 5 in Vanin et al. (2019).</td>
   </tr>
