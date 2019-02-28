@@ -28,4 +28,4 @@ The loss of axial load bearing capacity is assumed to happen for a higher drift 
 </p>
 
 
-[to sectional response](https://github.com/FrancescoVanin/OpenSees/wiki/Sectional-response)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
+[to drift capacity model definition](https://github.com/FrancescoVanin/OpenSees/wiki/Drift-capacity-model-definition)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
