@@ -26,5 +26,5 @@ Details on the shear model formulation, as well as on the flexural model are pre
   &nbsp;
 </p>
 
-
-[back to standard element definition](https://github.com/FrancescoVanin/OpenSees/wiki/Standard-element-definition)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
+[to Gambarotta-Lagomarsino model](https://github.com/FrancescoVanin/OpenSees/wiki/Gambarotta-Lagomarsino-model)      / 
+    [back to standard element definition](https://github.com/FrancescoVanin/OpenSees/wiki/Standard-element-definition)    /     [home](https://github.com/FrancescoVanin/OpenSees/wiki/Home) 
