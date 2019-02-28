@@ -1,1 +1,3 @@
-dfgdfgf
+From lumped rotations at the rotational interfaces, the element calculates smeared deformations along a certain integration length for each section, which is a user input. In such way the flexural behaviour can be expressed in terms of a proper moment/curvature sectional model. The first section has, in addition, to account for the torsional response of the element, which is treated as linearly elastic.
+
+The implementation of the macroelement allows for the use of any sectional model in Opensees, including fibre sections of generic shape making use of complex uniaxial material models at the local scale.
