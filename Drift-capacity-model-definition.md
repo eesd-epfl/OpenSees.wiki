@@ -41,6 +41,31 @@ Where:
 Such model, which is given as an example and is not meant to be extended directly to other masonry typologies, is&nbsp;defined imposing <em>&#946</em>=1 and a function in the form:
 </p>
 
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/eqs/09_driftModel4.JPG" height="70" /><\p>
+
+A constant drift capacity for all axial load ratios is obtained through the simpler definition, if only one parameter is given:
+
+
+```
+-driftShear $driftS -driftFlexure $driftF 
+```
+
+
+The loss of axial load bearing capacity can be modelled as well through a drift criterion. It is assumed that the drift criterion governing the axial collapse can be obtained multiplying the drift criterion related to the loss of lateral force capacity by a factor <em>&#945<sub>ACHC</sub></em> defined as:
+
+```
+-AxialCollapseRatio $alphaAC_HC 
+```
+
+If no factor is specified, the element maintains its axial load bearing capacity for any imposed drift. As a standard option, after attainement of the drift criteria defining the loss of lateral or axial load bearing capacity, the response of the element in the corresponding directions is cancelled. The user can however impose a factor for multiplying the resisting forces, to model a partial force reduction:
+
+
+```
+-failureFactor $failureFactor 
+```
+
+If the flags "failureFactorF" or "failureFactorS" are used, different factors can be specified for shear and flexural failure.
+
 
 <p>
   &nbsp;
