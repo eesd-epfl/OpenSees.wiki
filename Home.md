@@ -49,9 +49,9 @@ Next to providing the necessary documentation as well as the input code and an e
 * [Shear interface recorders](https://github.com/FrancescoVanin/OpenSees/wiki/Shear-interface-recorders)
 
 ### Additional elements and material models for equivalent frame modelling of masonry buildings
-* Zero-length element definition
-* No-crushing material for wall-to-wall connections
-* Frictional material for floor-to-wall connection
+* [Zero-length element definition](https://github.com/FrancescoVanin/OpenSees/wiki/Zero-length-elements-definition)
+* [No-crushing material for wall-to-wall connections](https://github.com/FrancescoVanin/OpenSees/wiki/Wall-to-wall-connections)
+* [Frictional material for floor-to-wall connection](https://github.com/FrancescoVanin/OpenSees/wiki/Floor-to-wall-connections)
 * [Orthotropic elastic membrane for floors](https://github.com/FrancescoVanin/OpenSees/wiki/Orthotropic-membrane)
 
 ### Preprocessing
