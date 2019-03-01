@@ -21,7 +21,7 @@
 * [Shear interface recorders](https://github.com/FrancescoVanin/OpenSees/wiki/Shear-interface-recorders)
 
 ### Additional libraries for equivalent frame modelling
-* Zero-length element definition
+* [Zero-length element definition](https://github.com/FrancescoVanin/OpenSees/wiki/Zero-length-elements-definition)
 * No-crushing material for wall-to-wall connections
 * Frictional material for floor-to-wall connection
 * [Orthotropic elastic membrane for floors](https://github.com/FrancescoVanin/OpenSees/wiki/Orthotropic-membrane)
