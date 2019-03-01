@@ -3,7 +3,7 @@ Wall-to-wall connections can be modelled as rigid connections if the user is not
 On the other hand, if the user wants to capture a possible failure of wall-to-wall connections, they can be modelled through [zero-length elements](https://github.com/FrancescoVanin/OpenSees/wiki/Zero-length-elements-definition) to which a proper uniaxial material model is attached.  Any uniaxial material featuring a finite, non-zero tensile strength and proper crack-closure description is suitable, for example [Concrete02](http://opensees.berkeley.edu/wiki/index.php/Concrete02_Material_--_Linear_Tension_Softening).
 
 
-Alternatively, a very simple one, developed for the use in a wall-to-wall interface, is provided in the library TensionDamage1d (download binary or build your own). The material features a linear elastic behaviour in compression, with no crushing, and a finite tensile strength with exponential softening. The syntax is:
+Alternatively, a very simple one, developed for the use in a wall-to-wall interface, is provided in the library TensionDamage1d ([download binary](https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/material/cpp/TensionDamage1d/x64/Release/TensionDamage1d.dll) 64bit for Windows or [build your own](https://github.com/FrancescoVanin/OpenSees/tree/master/DEVELOPER/material/cpp/TensionDamage1d/TensionDamage1d)). The material features a linear elastic behaviour in compression, with no crushing, and a finite tensile strength with exponential softening. The syntax is:
 
 ```
 uniaxialMaterial TensionDamage1d  $matTag  $k  $Ft  $GfI
