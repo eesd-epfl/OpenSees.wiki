@@ -23,7 +23,7 @@
 ### Additional libraries for equivalent frame modelling
 * [Zero-length element definition](https://github.com/FrancescoVanin/OpenSees/wiki/Zero-length-elements-definition)
 * [No-crushing material for wall-to-wall connections](https://github.com/FrancescoVanin/OpenSees/wiki/Wall-to-wall-connections)
-* Frictional material for floor-to-wall connection
+* [Frictional material for floor-to-wall connection](https://github.com/FrancescoVanin/OpenSees/wiki/Floor-to-wall-connections)
 * [Orthotropic elastic membrane for floors](https://github.com/FrancescoVanin/OpenSees/wiki/Orthotropic-membrane)
 
 ### Downloads
