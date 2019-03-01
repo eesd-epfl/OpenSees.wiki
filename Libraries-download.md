@@ -4,7 +4,7 @@
 
 * GambarottaLagomarsinoModel.dll - for independent use.
 
-* CompressionDamage1d.dll - Tremuri material model, to be used in combination with a fibre section.
+* CompressionDamage1d.dll - Tremuri material model, to be used in combination with a fibre section ([download library 64bit/Win](https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/material/cpp/CompressionDamage1d/x64/Release/CompressionDamage1d.dll) --- [build](https://github.com/FrancescoVanin/OpenSees/tree/master/DEVELOPER/material/cpp/CompressionDamage1d/CompressionDamage1d) )
 
 * TensionDamage1d.dll - no-crushing material with limited tensile strength, for wall-to-wall connections ([download library 64bit/Win](https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/material/cpp/TensionDamage1d/x64/Release/TensionDamage1d.dll) --- [build](https://github.com/FrancescoVanin/OpenSees/tree/master/DEVELOPER/material/cpp/TensionDamage1d/TensionDamage1d) )
 
