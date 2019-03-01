@@ -32,6 +32,9 @@ Where:
 
 The material can however describe also a stress-strain relation, where the parameters would represent material stiffness, tensile strength and fracture energy divided by the integration length. As for application in a zero-length interface the material model must be formulated in terms of force-displacement; the (penalty) stiffness and the force capacity can be obtained integrating the properties of the material along a certain area attributed to the zero-length interface.
 
+<p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/opening_scheme.jpg" width="400" /> <\p>
+
+
 <p>
   &nbsp;
 </p>
