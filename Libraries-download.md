@@ -6,7 +6,7 @@
 
 * TensionDamage1d.dll - no-crushing material with limited tensile strength, for wall-to-wall connections ([download library 64bit/Win](https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/material/cpp/TensionDamage1d/x64/Release/TensionDamage1d.dll) --- [build](https://github.com/FrancescoVanin/OpenSees/tree/master/DEVELOPER/material/cpp/TensionDamage1d/TensionDamage1d) )
 
-* BeamFrictionSupport.dll - frictional beam support model. 
+* BeamFrictionSupport.dll - frictional beam support model ([download library 64bit/Win](https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/material/cpp/BeamFrictionSupport/x64/Release/BeamFrictionSupport.dll) --- [build](https://github.com/FrancescoVanin/OpenSees/tree/master/DEVELOPER/material/cpp/BeamFrictionSupport/BeamFrictionSupport) )
 
 Alternatively, the all previous libraries are already included in the OpenSees executable provided here. In addition, the executable includes the OrthotropicMembraneSection and NoTensionSection3d commands, and allows for the use of non-symmetric tangent stiffness in ND-zeroLength elements.
 
