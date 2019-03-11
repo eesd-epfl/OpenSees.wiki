@@ -2,7 +2,7 @@ The formulation of the macroelement is presented in the paper: Vanin F., Penna A
 
 The derivations that are not included in the paper can be downloaded [here](https://github.com/eesd-epfl/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/SUPPLEMENTAL_MATERIALS.pdf). They include:
 * the exact compatibility equations for large displacements
-* the expression of the incremental equilibrium matrix for the P-Delta formualation
+* the expression of the incremental equilibrium matrix for the P-Delta formulation
 * the derivation of equilibrium conditions when distributed loads are applied
 * the expressions defining the nonlinear elastic sectional model for flexure
 * the derivation of the consistent and lumped mass matrices and a discussion on the introduced error.
