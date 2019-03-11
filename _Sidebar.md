@@ -30,4 +30,4 @@
 * [Installing OpenSees on a new machine](https://github.com/FrancescoVanin/OpenSees/wiki/Installing-OpenSees)
 * [Libraries download](https://github.com/FrancescoVanin/OpenSees/wiki/Libraries-download)
 * [Examples library](https://github.com/FrancescoVanin/OpenSees/wiki/Examples-library)
-* [Supplemental materials](https://github.com/FrancescoVanin/OpenSees/wiki/Supplemental-materials)
+* [Supplemental materials](https://github.com/FrancescoVanin/OpenSees/wiki/Supplemental-materials-to-the-paper)
