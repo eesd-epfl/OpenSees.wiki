@@ -63,7 +63,7 @@ Next to providing the necessary documentation as well as the input code and an e
 ### Downloads
 * [Installing OpenSees on a new machine](https://github.com/FrancescoVanin/OpenSees/wiki/Installing-OpenSees)
 * [Libraries download](https://github.com/FrancescoVanin/OpenSees/wiki/Libraries-download)
-* [Supplemental materials](https://github.com/FrancescoVanin/OpenSees/wiki/Supplemental-materials-to-the-paper)
+* [Supplemental materials](https://github.com/FrancescoVanin/OpenSees/wiki/Supplemental-materials)
 
 ## Examples library
 
