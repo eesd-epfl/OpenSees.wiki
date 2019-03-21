@@ -8,7 +8,7 @@ However, in order to keep the simplicity of the macroelement formulation propose
 
 The coupled response for in-plane and out-of-plane rocking is exact if no compressive damage occurs, resulting in a nonlinear elastic model. The sectional response in absence of compressive damage is obtained by analytical integration of the stresses in the compressed part of the section, possible as long as the material response is linear elastic in compression. A nonlinear correction term is applied to account in simplified manner for the crushing of the material. The material model that is postulated features no softening once the maximum strength is attained, infinite ductility and unloading to the origin.
 
-The response under different angles of roation of such section model is reported in the figure.
+The response under different angles of rotation of such section model is reported in the figure.
 
 <p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/IP_OOP_mixed.jpg" width="550" /><\p>
 
