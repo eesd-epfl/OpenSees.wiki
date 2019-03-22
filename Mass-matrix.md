@@ -1,7 +1,7 @@
 ## Consistent mass matrix
 
 <p>
-Considering the displacement field deriving from the kinematics of the macrolement, it is possible to express its consistent mass matrix, which is not diagonal. With respect to the ordering of dofs described in the [macrolement formulation](https://github.com/FrancescoVanin/OpenSees/wiki/Macroelement-formulation), the consistent mass matrix is (where <em>&#961</em> is the material density, <em>H</em> is the total length of the macroelement, and <em>A</em> its cross-section area):
+Considering the displacement field deriving from the kinematics of the macrolement, it is possible to express its consistent mass matrix, which is not diagonal. With respect to the ordering of dofs described in the macrolement formulation, the consistent mass matrix is (where <em>&#961</em> is the material density, <em>H</em> is the total length of the macroelement, and <em>A</em> its cross-section area):
 </p>
 
 <p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/eqs/08_MassConsistent.JPG" height="160" /><\p>
