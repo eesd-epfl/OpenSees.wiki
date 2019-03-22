@@ -7,7 +7,9 @@ Considering the displacement field deriving from the kinematics of the macroleme
 <p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/eqs/08_MassConsistent.JPG" height="160" /><\p>
 
 
-The matrix is computed assuming that the mass is concentrated along the element height. Being the matrix non diagonal, its use is advisable in any case in which a non-diagonal mass matrix does not introduce issues in the solution of the nonlinear problem. Check the applicability when combined with particular solvers, or when explicit algorithms, that could be significantly accelerated if the mass matrix is diagonal, are used. For standard applications, with a GenSparse solver, and with a Newmark implicit scheme that would anyway require a new factorisation at every iteration, the consistent mass matrix is surely applicable and advised.
+The matrix is computed assuming that the mass is concentrated along the element height. If the element is defined as "gable", a consistent mass matrix is derived under the same hypotheses considering a triangular distribution of the distributed mass. 
+
+Being the matrix non diagonal, its use is advisable in any case in which a non-diagonal mass matrix does not introduce issues in the solution of the nonlinear problem. Check the applicability when combined with particular solvers, or when explicit algorithms, that could be significantly accelerated if the mass matrix is diagonal, are used. For standard applications, with a GenSparse solver, and with a Newmark implicit scheme that would anyway require a new factorisation at every iteration, the consistent mass matrix is surely applicable and advised.
 
 
 ## Lumped mass matrix
@@ -20,17 +22,11 @@ If the element is a gable, nodal masses are automatically assigned, ensuring a c
 
 <p align="center"> <img src="https://github.com/FrancescoVanin/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/eqs/08_MassLumpedGable.JPG" height="160" /><\p>
 
-If needed, the corresponding command assigning manually the translational mass is the one in the following. Rotational masses are not assigned here.
 
+**NOTE:** When node offsets are present, a correct treatment of such mass offset would introduce non-diagonal terms in the mass matrix. In order to keep the matrix diagonal, consistently with the formulation of other beam elements in OpenSees, the effect of such offsets is not accounted for. If this approach introduces relevant spurious effects, the user can either use:
 
-```
-# total mass of the gable   
-set   M       [expr 1./2.*$rho*$L*$t*$h]   
-
-mass  $iNode  [expr $M*5./12.] [expr $M*5./12.] [expr $M*5./12.]  0.  0.  0.  
-mass  $eNode  [expr $M*6./12.] [expr $M*6./12.] [expr $M*6./12.]  0.  0.  0.  
-mass  $jNode  [expr $M*1./12.] [expr $M*1./12.] [expr $M*1./12.]  0.  0.  0.
-```
+- rigid-beam links to avoid node offsets
+- a non-diagonal consistent mass matrix 
 
 <p>
   &nbsp;
