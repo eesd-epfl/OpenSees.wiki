@@ -21,4 +21,4 @@ The element is an adaptation of the existing DispBeamColumn2d class element. The
 2. "getSectionalAxialForceUnbalance": perform auxiliary computations and returns the unbalance in the axial forces at the integration points.
 
 ## Download of the opensees.exe containing the new element
-Downolad the executable here (LINK)
+Downolad the executable [here](https://github.com/FrancescoVanin/OpenSees/blob/master/Win64/bin/OpenSees.exe) (64-bit version, built for a Windows machine)
