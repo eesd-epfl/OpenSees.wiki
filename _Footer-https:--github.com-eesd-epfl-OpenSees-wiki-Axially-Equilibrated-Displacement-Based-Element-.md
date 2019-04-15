@@ -1,4 +1,4 @@
-## License
+## License test
 The work by the EESD laboratory is shared under the license CC BY 4.0.
 [Link to copyright agreement of OpenSees](https://github.com/OpenSees/OpenSees/blob/master/COPYRIGHT)
 
