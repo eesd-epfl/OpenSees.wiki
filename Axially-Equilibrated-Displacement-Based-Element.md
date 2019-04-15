@@ -8,7 +8,9 @@ LINK: conference paper (presented in the COMPDYN conference held in Rhodos 2017)
 
 ## Application examples
 The tcl files required to run the application examples of Section 3 of the paper "AXIALLY EQUILIBRATED DISPLACEMENT-BASED BEAM ELEMENT: IMPLEMENTATION IN OPENSEES AND APPLICATION TO DYNAMIC ANALYSIS OF STRUCTURES" are provided in the following:
+
 [Static Analysis](https://github.com/eesd-epfl/OpenSees/blob/master/EXAMPLES/AxiallyEquilibratedDBBeam/Models_static.zip): run MAIN_push and MAIN_Cyclic for pushover and reversed cyclic analysis
+
 [Dynamic Analysis](https://github.com/eesd-epfl/OpenSees/blob/master/EXAMPLES/AxiallyEquilibratedDBBeam/Models_dynamic.zip): run MAIN_dyn for dynamic analysis
 
 ## Element source code 
