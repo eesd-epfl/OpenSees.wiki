@@ -38,4 +38,4 @@ The element is an adaptation of the existing DispBeamColumn2d class element. The
 Downolad the executable [here](https://github.com/FrancescoVanin/OpenSees/blob/master/Win64/bin/OpenSees.exe) (64-bit version, built for a Windows machine)
 
 ## Citation
-D. Tarquini, J.P. Almeida, K Beyer, "_Axially equilibrated displacement-based beam element for simulating the cyclic inelastic behaviour of RC members_", Earthquake Engineering and Structural Dynamics, 2017; 46:1471–1492, doi:10.1002/eqe.2865
+D. Tarquini, J.P. Almeida, K Beyer (2017) "_Axially equilibrated displacement-based beam element for simulating the cyclic inelastic behaviour of RC members_", Earthquake Engineering and Structural Dynamics; 46:1471–1492, doi:10.1002/eqe.2865
