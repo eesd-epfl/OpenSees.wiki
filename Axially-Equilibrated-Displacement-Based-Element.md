@@ -2,12 +2,16 @@
 The axially equilibrated displacement-based element (DB/ae) is a distributed plasticity displacement-based element in which axial equilibrium is strictly verifiedalong the element length. The assumed transversal displacement field ensures a linear curvature profile, which is used to simulate the effect of tension shift in RC members subjected to lateral loading.
 
 ## Corresponding documentation
-LINK: article published in the Earthquake Engineering and Structural Dynamics journal in 2017. It contains the motivation, mathematical background and validation of the proposed finite element.
+Journal article:
 
-LINK: conference paper (presented in the COMPDYN conference held in Rhodos 2017) which outlines the implementation of the finite element in the OPENSEES platform.  								 
+[_Axially equilibrated displacement-based beam element for simulating the cyclic inelastic behaviour of RC members_](https://infoscience.epfl.ch/record/223534?ln=en) published in the Earthquake Engineering and Structural Dynamics journal in 2017. It contains the motivation, mathematical background and validation of the proposed finite element.
+
+Conference paper:
+
+[_Axially equilibrated displacement-based beam element: implementation in Opensees and application to dynamic analysis of Structures_](https://infoscience.epfl.ch/record/229224?ln=en) (presented in the COMPDYN conference held in Rhodos 2017) which outlines the implementation of the finite element in the OPENSEES platform.  								 
 
 ## Application examples
-The tcl files required to run the application examples of Section 3 of the paper "AXIALLY EQUILIBRATED DISPLACEMENT-BASED BEAM ELEMENT: IMPLEMENTATION IN OPENSEES AND APPLICATION TO DYNAMIC ANALYSIS OF STRUCTURES" are provided in the following:
+The tcl files required to run the application examples of Section 3 of the paper "_Axially equilibrated displacement-based beam element: implementation in Opensees and application to dynamic analysis of structures_" are provided in the following:
 
 [Static Analysis](https://github.com/eesd-epfl/OpenSees/blob/master/EXAMPLES/AxiallyEquilibratedDBBeam/Models_static.zip): run MAIN_push and MAIN_Cyclic for pushover and reversed cyclic analysis
 
