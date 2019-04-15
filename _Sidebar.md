@@ -1,3 +1,5 @@
+<a href="https://goopics.net/i/xEAep"><img src="https://i.goopics.net/xEAep.png" alt="Image"></a>
+
 ### [Home](https://github.com/FrancescoVanin/OpenSees/wiki)
 
 ### Theory
