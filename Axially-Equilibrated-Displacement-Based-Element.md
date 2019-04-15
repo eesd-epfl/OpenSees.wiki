@@ -1,8 +1,22 @@
- Test
+# Element description:
+The axially equilibrated displacement-based element (DB/ae) is a distributed plasticity displacement-based element in which axial equilibrium is strictly verifiedalong the element length. The assumed transversal displacement field ensures a linear curvature profile, which is used to simulate the effect of tension shift in RC members subjected to lateral loading.
 
+## Corresponding documentation
+LINK: article published in the Earthquake Engineering and Structural Dynamics journal in 2017. It contains the motivation, mathematical background and validation of the proposed finite element.
 
-I. Link to download the executable of OpenSees containing the Axially Equilibrated Displacement Based Element (DB/ae): LINK.
+LINK: conference paper (presented in the COMPDYN conference held in Rhodos 2017) which outlines the implementation of the finite element in the OPENSEES platform.  								 
 
-II. Link to download the main references explaining the behaviour of the element: LINK
+## Application examples
+The tcl files required to run the application examples of Section 3 of the paper "AXIALLY EQUILIBRATED DISPLACEMENT-BASED BEAM ELEMENT: IMPLEMENTATION IN OPENSEES AND APPLICATION TO DYNAMIC ANALYSIS OF STRUCTURES" are provided in the following:
+Static analysis (LINK): run MAIN_push and MAIN_Cyclic for pushover and reversed cyclic analysis
+DYnamic Analysis (LINK): run MAIN_dyn for dynamic analysis
 
-III. Link to download few application examples including static and dynamic analyses: LINK 
+## Element source code 
+header file ".h" (LINK)
+source file ".cpp" (LINK)
+The element is an adaptation of the existing DispBeamColumn2d class element. The modifications regard the "update" and the "getBasicStiff" methods. Two new methods are added which are: 
+1. "getAxialStrainIncrement": perform auxiliary computations and returns the axial strain incrementsat the integration points;
+2. "getSectionalAxialForceUnbalance": perform auxiliary computations and returns the unbalance in the axial forces at the integration points.
+
+## Download of the opensees.exe containing the new element
+Downolad the executable here (LINK)
