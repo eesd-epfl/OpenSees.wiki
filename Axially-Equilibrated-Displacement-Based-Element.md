@@ -4,11 +4,15 @@ The axially equilibrated displacement-based element (DB/ae) is a distributed pla
 ## Corresponding documentation
 Journal article:
 
-[_Axially equilibrated displacement-based beam element for simulating the cyclic inelastic behaviour of RC members_](https://infoscience.epfl.ch/record/223534?ln=en) published in the Earthquake Engineering and Structural Dynamics journal in 2017. It contains the motivation, mathematical background and validation of the proposed finite element.
+[_Axially equilibrated displacement-based beam element for simulating the cyclic inelastic behaviour of RC members_](https://infoscience.epfl.ch/record/223534?ln=en), Earthquake Engineering and Structural Dynamics, 2017. 
+
+It contains the motivation, mathematical background and validation of the proposed finite element.
 
 Conference paper:
 
-[_Axially equilibrated displacement-based beam element: implementation in Opensees and application to dynamic analysis of Structures_](https://infoscience.epfl.ch/record/229224?ln=en) (presented in the COMPDYN conference held in Rhodos 2017) which outlines the implementation of the finite element in the OPENSEES platform.  								 
+[_Axially equilibrated displacement-based beam element: implementation in Opensees and application to dynamic analysis of Structures_](https://infoscience.epfl.ch/record/229224?ln=en), COMPDYN, Rhodos, 2017.
+
+It outlines the implementation of the finite element in the OPENSEESplatform.  	
 
 ## Application examples
 The tcl files required to run the application examples of Section 3 of the paper "_Axially equilibrated displacement-based beam element: implementation in Opensees and application to dynamic analysis of structures_" are provided in the following:
@@ -19,9 +23,13 @@ The tcl files required to run the application examples of Section 3 of the paper
 
 ## Element source code 
 header file ".h" (LINK)
+
 source file ".cpp" (LINK)
-The element is an adaptation of the existing DispBeamColumn2d class element. The modifications regard the "update" and the "getBasicStiff" methods. Two new methods are added which are: 
+
+The element is an adaptation of the existing DispBeamColumn2d class element. The modifications regard the "update" and the "getBasicStiff" methods. Two new methods are added which are:
+ 
 1. "getAxialStrainIncrement": perform auxiliary computations and returns the axial strain incrementsat the integration points;
+
 2. "getSectionalAxialForceUnbalance": perform auxiliary computations and returns the unbalance in the axial forces at the integration points.
 
 ## Download of the opensees.exe containing the new element
