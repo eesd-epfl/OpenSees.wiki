@@ -1,4 +1,4 @@
-# Element description:
+# Element description
 The axially equilibrated displacement-based element (DB/ae) is a distributed plasticity displacement-based element in which axial equilibrium is strictly verifiedalong the element length. The assumed transversal displacement field ensures a linear curvature profile, which is used to simulate the effect of tension shift in RC members subjected to lateral loading.
 
 [![Image](https://i.goopics.net/ZO9rl.jpg)](https://goopics.net/i/ZO9rl)
