@@ -22,9 +22,9 @@ The tcl files required to run the application examples of Section 3 of the paper
 [Dynamic Analysis](https://github.com/eesd-epfl/OpenSees/blob/master/EXAMPLES/AxiallyEquilibratedDBBeam/Models_dynamic.zip): run MAIN_dyn for dynamic analysis
 
 ## Element source code 
-header file ".h" (LINK)
+[Header file .h](https://github.com/eesd-epfl/OpenSees/blob/master/SRC/element/dispBeamColumn/AxEqDispBeamColumn2d.h)
 
-source file ".cpp" (LINK)
+[Source file .cpp](https://github.com/eesd-epfl/OpenSees/blob/master/SRC/element/dispBeamColumn/AxEqDispBeamColumn2d.cpp)
 
 The element is an adaptation of the existing DispBeamColumn2d class element. The modifications regard the "update" and the "getBasicStiff" methods. Two new methods are added which are:
  
