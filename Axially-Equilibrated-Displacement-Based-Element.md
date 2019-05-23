@@ -14,7 +14,7 @@ It contains the motivation, mathematical background and validation of the propos
 
 [_Axially equilibrated displacement-based beam element: implementation in Opensees and application to dynamic analysis of Structures_](https://infoscience.epfl.ch/record/229224?ln=en), COMPDYN, Rhodos, 2017.
 
-It outlines the implementation of the finite element in the OPENSEESplatform.  	
+It outlines the implementation of the finite element in the OPENSEES platform.  	
 
 ## Application examples
 The tcl files required to run the application examples of Section 3 of the paper "_Axially equilibrated displacement-based beam element: implementation in Opensees and application to dynamic analysis of structures_" are provided in the following:
