@@ -64,7 +64,7 @@ If no factor is specified, the element maintains its axial load bearing capacity
 -failureFactor $failureFactor 
 ```
 
-If the flags "failureFactorF" or "failureFactorS" are used, different factors can be specified for shear and flexural failure.
+If the flags "failureFactorFlexure" or "failureFactorShear" are used, different factors can be specified for shear and flexural failure.
 
 
 <p>
