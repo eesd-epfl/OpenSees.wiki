@@ -34,7 +34,7 @@ element ShellMITC4 $eTag $nI $nJ $nK $nL $secTag
     </tr>
     <tr>
       <td>angle</td>
-      <td>angle of material axis <i>1</i> with respect to the <i>local</i> axis <i>x</i></td>
+      <td>angle of material axis <i>1</i> with respect to the <i>local</i> axis <i>x</i> (°degrees) </td>
     </tr>
 </table>
 
