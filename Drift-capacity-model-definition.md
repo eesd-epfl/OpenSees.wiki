@@ -20,7 +20,7 @@ Where:
     </tr>
     <tr>
       <td>fcLt</td>
-      <td>product of the compressive strength <em>f<sub>c</sub></em> times the section area <em>A=Lt</em>. Must be omitted in all cases, except when the flags &quot;fiberSection&quot;,&nbsp;&quot;fiberSectionShearModel1d&quot;, or &quot;custom&quot; are used.&nbsp;</td>
+      <td>product of the compressive strength <em>f<sub>c</sub></em> times the section area <em>A=Lt</em>. Must be omitted in all cases, except when the flags &nbsp;&quot;fiberSectionShearModel1d&quot;, or &quot;custom&quot; are used.&nbsp;</td>
     </tr>
     <tr>
       <td>beta</td>
