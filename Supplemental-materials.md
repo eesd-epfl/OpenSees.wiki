@@ -6,3 +6,5 @@ The derivations that are not included in the paper can be downloaded [here](http
 * the derivation of equilibrium conditions when distributed loads are applied
 * the expressions defining the nonlinear elastic sectional model for flexure
 * the derivation of the consistent and lumped mass matrices and a discussion on the introduced error.
+
+#  **Code for generating OpenSEES models from Tremuri**
