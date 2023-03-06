@@ -5,7 +5,9 @@ In the direction normal to the interface (x-direction of the interface), a uniax
 In the first step of the material iterative cycle, the axial force acting on the interface is computed based on the uniaxial material model assigned to the axial direction. In the second step, the calculated axial force is used to compute a yield function for the shear stress in the local y-z plane. For this purpose, an iterative return-mapping algorithm was implemented. The degradation of the cohesion is modelled through the input of the fracture energy value, and the frictional force is evaluated from the axial force and the friction coefficient. The input parameters for this interface model are therefore: a uniaxial material model, the cohesion force of the interface (ci), Mode II fracture energy of the interface (Gf,II) and a friction coefficient of the interface (μi).
 ![](https://github.com/eesd-epfl/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/cohesionfriction3d_image.jpg)
 The input structure is:
+```
 nDMaterial CohesionFriction3d $matTag $G  $mu  $c  $GfII -axialMaterial axialmatTag
+```
 
 Where:
 <html>
