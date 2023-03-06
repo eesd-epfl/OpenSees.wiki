@@ -53,7 +53,7 @@ Next to providing the necessary documentation as well as the input code and an e
 * [No-crushing material for wall-to-wall connections](https://github.com/FrancescoVanin/OpenSees/wiki/Wall-to-wall-connections)
 * [Frictional material for floor-to-wall connection](https://github.com/FrancescoVanin/OpenSees/wiki/Floor-to-wall-connections)
 * [Orthotropic elastic membrane for floors](https://github.com/FrancescoVanin/OpenSees/wiki/Orthotropic-membrane)
-* [nD material for unit-to-unit connections in aggregates](https://github.com/FrancescoVanin/OpenSees/wiki/Orthotropic-membrane)
+* [nD material for unit-to-unit connections in aggregates](https://github.com/eesd-epfl/OpenSees/wiki/nD-material-for-unit-to-unit-connections-in-aggregates)
 
 ### Preprocessing
 * Plug-in for Rhino - coming soon
