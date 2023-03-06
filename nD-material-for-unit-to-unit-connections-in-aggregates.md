@@ -24,7 +24,7 @@ axialmatTag | Axial material tag
 </body>
 </html>
 
-The CohesionFriction3D ND material model is often paired with [TensionDamage1D](https://wiki.epfl.ch/openseesmasonry/nocrushing-material) non crushing material to simulate the axial interaction and obtain the force for the computation of the yield function.
+The CohesionFriction3D ND material model is often paired with [TensionDamage1D](https://github.com/eesd-epfl/OpenSees/wiki/Wall-to-wall-connections) non crushing material to simulate the axial interaction and obtain the force for the computation of the yield function.
 
 **References**
 
