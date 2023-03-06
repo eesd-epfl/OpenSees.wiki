@@ -3,9 +3,7 @@ To model the response of the interface between two units, an nD material model n
 In the direction normal to the interface (x-direction of the interface), a uniaxial material model is assigned by a user. The shear displacement is computed as resultant from the displacements in the y- and z-direction of the interface, which are the in-plane directions of the interface. The shear force that can be transmitted by the interface is limited by the friction force, which is computed from the instantaneous axial force that acts across the interface, a friction coefficient and an exponentially degrading cohesion law. It was built upon  the work by Lourenco (1996) and Vanin et al. (2020) and extended the latter from a 2D to a 3D problem.
 
 In the first step of the material iterative cycle, the axial force acting on the interface is computed based on the uniaxial material model assigned to the axial direction. In the second step, the calculated axial force is used to compute a yield function for the shear stress in the local y-z plane. For this purpose, an iterative return-mapping algorithm was implemented. The degradation of the cohesion is modelled through the input of the fracture energy value, and the frictional force is evaluated from the axial force and the friction coefficient. The input parameters for this interface model are therefore: a uniaxial material model, the cohesion force of the interface (ci), Mode II fracture energy of the interface (Gf,II) and a friction coefficient of the interface (μi).
-
 ![](https://github.com/eesd-epfl/OpenSees/blob/master/DEVELOPER/element/cpp/Macroelement3d/wiki/images/cohesionfriction3d_image.jpg)
-
 The input structure is:
 nDMaterial CohesionFriction3d $matTag $G  $mu  $c  $GfII -axialMaterial axialmatTag
 
